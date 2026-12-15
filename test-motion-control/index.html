@@ -106,6 +106,18 @@
   .soon .thumb { display: flex; align-items: center; justify-content: center; }
   .soon-txt, .soon .vlabel { color: var(--muted); }
   .soon-txt { font-size: 14px; }
+  .lb { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 24px 16px; background: rgba(13, 13, 13, 0.95); }
+  .lb.open { display: flex; }
+  .lb-box { width: min(1100px, 100%, calc((100vh - 120px) * 16 / 9)); }
+  .lb.vertical .lb-box { width: min(100%, calc((100vh - 120px) * 9 / 16)); }
+  .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 10px; color: #f0efec; font-size: 14px; }
+  .lb-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lb-close { flex: none; background: none; border: 0; padding: 8px 0; color: #f0efec; font: 600 12px/1 "Inter", system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; }
+  .lb-close:hover { color: #fff; }
+  .lb-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .lb.vertical .lb-frame { aspect-ratio: 9 / 16; }
+  .lb-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  body.lb-lock { overflow: hidden; }
   footer { margin-top: 72px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
   @media (max-width: 600px) {
     body { font-size: 16px; }
@@ -126,25 +138,25 @@
 </header>
 
 <h2>Les vidéos</h2>
-<p>Ces vidéos présentent trois scènes tests de motion control IA. Des personnages ont été filmés dans des lieux ordinaires (bureau, terrasse…), puis l'IA les a transportés dans un Paris ancien, costumes compris. Cliquez sur une vignette pour ouvrir la vidéo.</p>
+<p>Ces vidéos présentent trois scènes tests de motion control IA. Des personnages ont été filmés dans des lieux ordinaires (bureau, terrasse…), puis l'IA les a transportés dans un Paris ancien, costumes compris. Cliquez sur une vignette pour lancer la vidéo.</p>
 
 <div class="videos">
   <div class="vscene">
     <p class="vscene-title">1. Le bureau</p>
     <div class="vgrid">
-      <a class="vcard" href="https://vimeo.com/1255481481/7bf6781250" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255481481" data-h="7bf6781250" data-title="1. Le bureau · Images d'origine" href="https://vimeo.com/1255481481/7bf6781250" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237694651-8cccafbf62d6c6f9dbbba1bfe7ac46cc8e7cb5493dc91bf710d0566b93937703-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Images d'origine</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255481482/d6eb92aa25" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255481482" data-h="d6eb92aa25" data-title="1. Le bureau · Motion control IA" href="https://vimeo.com/1255481482/d6eb92aa25" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237693337-3470e184d5566823509a606b90cf6d483272e595dc49820d9dd666a20ee9f675-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Motion control IA</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255481479/3ed90dbc90" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255481479" data-h="3ed90dbc90" data-title="1. Le bureau · Superposition" href="https://vimeo.com/1255481479/3ed90dbc90" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237693348-23d3e54fce341e2ee66a937d4cadf3b98a2e7a8977374eda480fd6b0fa062b7a-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Superposition</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255481480/551e7948ca" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255481480" data-h="551e7948ca" data-title="1. Le bureau · Version verticale" data-vertical="1" href="https://vimeo.com/1255481480/551e7948ca" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237693354-0353c8fb4d9f55aea4dec7127b312070b144da63e4c6353c93a69394d30282ba-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Version verticale</span>
       </a>
@@ -153,19 +165,19 @@
   <div class="vscene">
     <p class="vscene-title">2. La calèche</p>
     <div class="vgrid">
-      <a class="vcard" href="https://vimeo.com/1255487339/a28f440373" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255487339" data-h="a28f440373" data-title="2. La calèche · Images d'origine" href="https://vimeo.com/1255487339/a28f440373" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237703386-38a231371d35f2bb8eac7b35660a08e807d6f3888c8444a4183a632b6b1cd8a4-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Images d'origine</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255487338/69128b349e" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255487338" data-h="69128b349e" data-title="2. La calèche · Motion control IA" href="https://vimeo.com/1255487338/69128b349e" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237703394-05ddda79724a18261293aff0c2ce21b80a8d420ebeff058b60c63ae6c12a836b-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Motion control IA</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255487397/f60f6171e8" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255487397" data-h="f60f6171e8" data-title="2. La calèche · Superposition" href="https://vimeo.com/1255487397/f60f6171e8" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237703508-4ff856c17fac2041fdb2d15b37a8d265ed22885c9367838165754bf352c8f46e-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Superposition</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255487432/624cc37f9a" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255487432" data-h="624cc37f9a" data-title="2. La calèche · Version verticale" data-vertical="1" href="https://vimeo.com/1255487432/624cc37f9a" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237703513-1d8cebaadbbee36e9aa085de85f8097622be28f89f379282d0d5e710b2f712c8-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Version verticale</span>
       </a>
@@ -174,19 +186,19 @@
   <div class="vscene">
     <p class="vscene-title">3. Le jardin</p>
     <div class="vgrid">
-      <a class="vcard" href="https://vimeo.com/1255488781/b5f53adeae" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255488781" data-h="b5f53adeae" data-title="3. Le jardin · Images d'origine" href="https://vimeo.com/1255488781/b5f53adeae" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237705659-c904756e34df5d7161c8d1e9a5b8a230b60033682d90cbd535b68d849cd650f1-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Images d'origine</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255488782/f40ab09823" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255488782" data-h="f40ab09823" data-title="3. Le jardin · Motion control IA" href="https://vimeo.com/1255488782/f40ab09823" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237706467-951bbde48dff2d68cafdd2e829aa5c1a0bfcd33f4bff05b2cabc6e748ea6a3e9-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Motion control IA</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255488783/8cc542bbae" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255488783" data-h="8cc542bbae" data-title="3. Le jardin · Superposition" href="https://vimeo.com/1255488783/8cc542bbae" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237705651-b672ef717721f7537d467a17b315ee4cd0dc6306bb4b2b16b89d6536723cbe71-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Superposition</span>
       </a>
-      <a class="vcard" href="https://vimeo.com/1255490558/c095c9112b" target="_blank" rel="noopener">
+      <a class="vcard" data-vimeo="1255490558" data-h="c095c9112b" data-title="3. Le jardin · Version verticale" data-vertical="1" href="https://vimeo.com/1255490558/c095c9112b" target="_blank" rel="noopener">
         <span class="thumb"><img src="https://i.vimeocdn.com/video/2237708822-46ad8419c35981dafad5f77d77f26654212cebe77ede27823354c0020ba2e341-d_640" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></span>
         <span class="vlabel">Version verticale</span>
       </a>
@@ -300,5 +312,45 @@
 <footer>15 décembre 2026</footer>
 
 </main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Lecteur vidéo">
+  <div class="lb-box">
+    <div class="lb-bar"><span class="lb-title" id="lb-title"></span><button class="lb-close" id="lb-close" type="button">Fermer ✕</button></div>
+    <div class="lb-frame" id="lb-frame"></div>
+  </div>
+</div>
+<script>
+(function () {
+  var lb = document.getElementById('lb'), frame = document.getElementById('lb-frame'), title = document.getElementById('lb-title');
+  function open(a) {
+    var src = 'https://player.vimeo.com/video/' + a.dataset.vimeo + '?h=' + a.dataset.h + '&autoplay=1&title=0&byline=0&portrait=0&dnt=1';
+    var f = document.createElement('iframe');
+    f.src = src;
+    f.allow = 'autoplay; fullscreen; picture-in-picture';
+    f.allowFullscreen = true;
+    f.title = a.dataset.title;
+    frame.innerHTML = '';
+    frame.appendChild(f);
+    title.textContent = a.dataset.title;
+    lb.classList.toggle('vertical', a.dataset.vertical === '1');
+    lb.classList.add('open');
+    document.body.classList.add('lb-lock');
+  }
+  function close() {
+    lb.classList.remove('open');
+    frame.innerHTML = '';
+    document.body.classList.remove('lb-lock');
+  }
+  document.querySelectorAll('a.vcard[data-vimeo]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      open(a);
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click', close);
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+})();
+</script>
 </body>
 </html>
