@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tests de motion control IA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f3ee;
+    --paper: #fffdf9;
+    --ink: #1f1c19;
+    --muted: #6b645c;
+    --line: #e3ddd3;
+    --accent: #7a1f2b;
+    --soft: #efe9df;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151311;
+      --paper: #1c1a17;
+      --ink: #ece6dc;
+      --muted: #a39b90;
+      --line: #34302a;
+      --accent: #d58a93;
+      --soft: #26231f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 "Inter", system-ui, -apple-system, sans-serif;
+  }
+  main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  header { margin-bottom: 48px; }
+  h1, h2, h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+  }
+  h1 { font-size: clamp(38px, 6vw, 56px); margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0; }
+  h2 {
+    font-size: 32px;
+    margin: 64px 0 18px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+  }
+  h3 { font-size: 24px; margin: 40px 0 12px; color: var(--accent); }
+  p { margin: 0 0 16px; }
+  strong { font-weight: 600; }
+  ul, ol { padding-left: 22px; margin: 0 0 16px; }
+  li { margin-bottom: 14px; }
+  li li { margin-bottom: 6px; }
+  li > p { margin-bottom: 10px; }
+  .caption { color: var(--muted); font-style: italic; font-size: 15px; margin: 22px 0 8px; }
+  figure { margin: 14px 0 26px; }
+  figure img, figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background: var(--soft);
+  }
+  figure img.narrow { max-width: 560px; margin: 0 auto; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  .table-wrap { overflow-x: auto; margin: 22px 0 26px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 15px;
+  }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+  tr:last-child td { border-bottom: 0; }
+  td a { color: var(--accent); font-weight: 500; text-decoration: none; }
+  td a:hover { text-decoration: underline; }
+  .pending { color: var(--muted); }
+  footer { margin-top: 72px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    main { padding: 36px 16px 64px; }
+    h2 { font-size: 28px; margin-top: 48px; }
+    h3 { font-size: 22px; }
+    ul, ol { padding-left: 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Tests de motion control IA</h1>
+  <p class="meta">15 décembre 2026</p>
+</header>
+
+<h2>Les vidéos</h2>
+<p>Ces vidéos présentent trois scènes tests de motion control IA. Des personnages ont été filmés dans des lieux ordinaires (bureau, terrasse…), puis l'IA les a transportés dans un Paris ancien, costumes compris :</p>
+
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Scène</th><th>Images d'origine</th><th>Motion control IA</th><th>Superposition</th><th>Version verticale</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1. Le bureau</td><td class="pending">à venir</td><td class="pending">à venir</td><td class="pending">à venir</td><td class="pending">à venir</td></tr>
+    <tr><td>2. La calèche</td><td class="pending">à venir</td><td class="pending">A · B</td><td class="pending">A · B</td><td class="pending">A · B</td></tr>
+    <tr><td>3. Le jardin</td><td class="pending">à venir</td><td class="pending">à venir</td><td class="pending">à venir</td><td class="pending">à venir</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>Chaque scène est livrée en quatre versions :</p>
+<ol>
+  <li><strong>Images d'origine :</strong> le montage avec les images de la caméra, telles qu'elles ont été tournées.</li>
+  <li><strong>Motion control IA :</strong> le même montage, transformé par l'IA.</li>
+  <li><strong>Superposition :</strong> l'image d'origine, avec le motion control par-dessus à 50 % d'opacité. Cette version permet de mesurer à quel point l'IA suit les mouvements des comédiens.</li>
+  <li><strong>Version verticale :</strong> les trois versions empilées les unes sous les autres, pour comparaison.</li>
+</ol>
+
+<h2>Avant de regarder</h2>
+<p>Le but était de valider une méthode, pas de livrer un produit fini :</p>
+<ul>
+  <li><strong>Ce sont des tests.</strong> Ne pas chercher le bon raccord, certains ne sont pas optimaux. Quelques erreurs connues ont été laissées telles quelles, car elles se corrigent facilement en production (l'intérieur du livre dans la SC01 reproduit l'intérieur du livre filmé au lieu d'un intérieur de livre d'époque).</li>
+  <li><strong>Les décors sont sommaires.</strong> Ils n'ont pas été très travaillés : ils ont juste servi à faire les tests. En production, la recherche de décors ira plus loin.</li>
+  <li><strong>Ce n'est pas de l'incrustation.</strong> Il faut oublier la logique du fond vert : on ne découpe pas les comédiens pour les poser sur un décor. L'IA régénère toute l'image à partir de la prise (décor, costumes, lumière et comédiens eux-mêmes).</li>
+  <li><strong>De petits écarts avec la prise sont normaux.</strong> Comme tout est régénéré, les gestes et les expressions peuvent différer légèrement du tournage.</li>
+</ul>
+
+<h2>Les images de départ</h2>
+<p>Voici les images de référence dont on est parti : les costumes, les décors et les accessoires que l'IA a reçus pour transformer les prises.</p>
+
+<h3>Les costumes, communs aux trois scènes</h3>
+<figure><img src="costumes.jpg" alt="Planches des costumes bordeaux et bleu" loading="lazy"></figure>
+
+<h3>Scène 1 : le bureau</h3>
+<figure><img src="decor-bureau.jpg" alt="Référence du décor du bureau" loading="lazy"></figure>
+<figure><img class="narrow" src="plan-bureau.png" alt="Plan du bureau vu de dessus" loading="lazy"></figure>
+<p class="caption">Les accessoires : le livre, l'encrier et la plume.</p>
+<figure><img src="accessoires.jpg" alt="Le livre, l'encrier et la plume" loading="lazy"></figure>
+
+<h3>Scène 2 : la calèche</h3>
+<figure><img src="caleche.jpg" alt="Référence de la calèche" loading="lazy"></figure>
+<p class="caption">Les plaques de décor de la rue, une par axe de caméra.</p>
+<figure><img src="rue.jpg" alt="Plaques de décor de la rue" loading="lazy"></figure>
+
+<h3>Scène 3 : la promenade au jardin</h3>
+<figure><img src="jardin.jpg" alt="Référence du jardin" loading="lazy"></figure>
+<p class="caption">Les plaques de décor de deux plans : la haie en enfilade, puis de face.</p>
+<figure><img src="jardin-plaques.jpg" alt="Plaques de décor du jardin" loading="lazy"></figure>
+
+<h2>Scène par scène</h2>
+
+<h3>Scène 1 : le bureau</h3>
+<ul>
+  <li>
+    <p><strong>Le décor suit la géométrie du lieu de tournage.</strong> Pour ce premier essai, par souci de simplicité, le bureau a été choisi d'abord, puis le décor IA a été construit selon sa géométrie. La fenêtre du décor est au même endroit que celle du bureau : la lumière vient donc du même côté. En production, les deux approches restent possibles. Si le lieu de tournage est imposé ou choisi pour sa praticité, on construit le décor sur sa géométrie, comme ici. Si on tourne sur un plateau qu'on peut aménager librement, mieux vaut générer d'abord les planches de décor, puis installer le plateau en fonction.</p>
+    <figure><img src="scene1-avant-apres.jpg" alt="Scène 1, gros plan au tournage et après le motion control" loading="lazy"></figure>
+  </li>
+  <li>
+    <p><strong>Erreur connue, le livre.</strong> Une fois ouvert sur la table, le livre pris dans la bibliothèque montre encore l'intérieur du livre filmé, au lieu de pages d'époque. Ce détail se corrige facilement ; on l'a laissé tel quel pour ce test.</p>
+    <figure><img src="livre.jpg" alt="Le livre ouvert, au tournage et après le motion control" loading="lazy"></figure>
+  </li>
+  <li>
+    <p><strong>Les inserts ne sont pas indispensables à tourner.</strong> Celui de la main qui prend le livre dans la bibliothèque a été tourné, mais l'IA obtient le même rendu en le régénérant from scratch avec les bonnes références. Quand un geste, un cadrage ou un accessoire compte vraiment, on peut néanmoins recommander de tourner l'insert, pour que l'IA et l'opérateur s'appuient sur une vraie référence.</p>
+    <figure><img src="insert.jpg" alt="L'insert de la main qui prend le livre, au tournage et après le motion control" loading="lazy"></figure>
+  </li>
+  <li>
+    <p><strong>La veste longue traverse l'accoudoir.</strong> Le personnage habillé en rouge porte une veste longue. Quand il s'assoit, elle se pose sur l'accoudoir et, la plupart du temps, passe à travers. Au tournage, le personnage ne portait pas de veste longue : l'IA n'avait aucune référence de la façon dont elle devait tomber et s'est retrouvée en difficulté.</p>
+    <p>Idéalement, le comédien aurait dû porter une veste longue au tournage. C'est le même principe que pour les accessoires : tout ce avec quoi les comédiens interagissent devrait exister sur le plateau. La veste n'a pas besoin d'être authentique, puisque l'IA génère le costume, mais elle doit en avoir la forme et la longueur. Elle se serait posée sur l'accoudoir puis aurait glissé naturellement, et l'IA aurait reproduit ce mouvement.</p>
+    <figure>
+      <video src="veste.mp4" poster="veste.jpg" autoplay muted loop playsinline preload="auto" aria-label="La veste en s'asseyant, au tournage et après le motion control"></video>
+      <figcaption>Au tournage et après le motion control, ralenti deux fois.</figcaption>
+    </figure>
+  </li>
+</ul>
+
+<h3>Scène 2 : la calèche</h3>
+<ul>
+  <li>
+    <p><strong>La question testée.</strong> Des comédiens filmés assis sur des chaises immobiles peuvent-ils être intégrés dans une calèche, où leurs corps devraient être un peu secoués ? Ou faut-il les faire bouger dès le tournage, avec un mécanisme ?</p>
+    <figure><img src="scene2-avant-apres.jpg" alt="Scène 2, tournage et motion control" loading="lazy"></figure>
+  </li>
+  <li><strong>Le résultat.</strong> Les comédiens ont été filmés sur des chaises fixes, et l'IA fait balancer leurs corps avec les mouvements de la calèche. Pas besoin de faire bouger les assises au tournage.</li>
+  <li><strong>Deux inserts n'ont pas été tournés du tout</strong>, et ils fonctionnent très bien.</li>
+  <li><strong>Anachronismes connus.</strong> On voit par endroits des trottoirs, des gouttières, et par moments des plaques de rue ou des numéros de maison modernes, qui ne correspondent pas à l'époque. C'est vu : pour cet essai, la rigueur n'a pas été poussée plus loin.</li>
+</ul>
+
+<h3>Scène 3 : la promenade au jardin</h3>
+<ul>
+  <li>
+    <p><strong>Un toit-terrasse devenu jardin.</strong> La scène a été tournée sur un toit-terrasse, puis transformée en allée de jardin en hiver. Elle est muette : le test porte sur l'image seule.</p>
+    <figure><img src="scene3-avant-apres.jpg" alt="Scène 3, tournage et motion control" loading="lazy"></figure>
+  </li>
+  <li><strong>Un autre mode de l'IA.</strong> Cette scène a été générée avec un mode qui suit beaucoup plus fidèlement le jeu et les mouvements des comédiens. En contrepartie, il conserve davantage la lumière du tournage que l'autre mode : les personnages s'intègrent moins bien dans le décor, et ces prises demanderont sans doute un travail de relighting.</li>
+</ul>
+
+<h2>Recommandations pour le tournage</h2>
+<p>La règle ultime : on tourne toujours avec les objets avec lesquels les personnages interagissent. Les recommandations, dans l'ordre de la préparation :</p>
+<ol>
+  <li><strong>Décider les décors IA d'abord.</strong> Une fois les décors choisis, on organise le plateau de tournage en fonction, pour en respecter la géométrie (sauf si le lieu de tournage impose des contraintes : on construit alors le décor sur sa géométrie, comme pour la scène 1).</li>
+  <li><strong>Respecter la direction de la lumière.</strong> C'est un point très important : la source de lumière du tournage doit être placée comme celle du décor. Dans la scène 1, la fenêtre du décor est au même endroit que la fenêtre du bureau.</li>
+  <li><strong>Tourner avec les objets.</strong> L'IA a besoin d'une vraie référence pour que les corps réagissent juste :
+    <ul>
+      <li>Quand on s'assoit sur une chaise, les jambes s'écrasent un peu et le corps se place d'une façon précise.</li>
+      <li>Quand on prend un livre, il faut avoir un livre en main.</li>
+      <li>Les accessoires n'ont pas besoin d'être authentiques, mais ils doivent avoir à peu près la même forme et la même taille.</li>
+    </ul>
+  </li>
+  <li><strong>Habiller les comédiens à la silhouette du costume final.</strong> Le costume est généré par l'IA, donc la véritable veste n'est pas nécessaire, mais sa longueur compte. Si Marc avait porté une veste longue au tournage, elle se serait posée sur l'accoudoir puis aurait glissé normalement, et l'IA aurait recopié ce mouvement.</li>
+  <li><strong>Pas besoin de faire bouger les comédiens dans un véhicule.</strong> Pour une scène en calèche, des chaises fixes suffisent : l'IA fait balancer les corps avec les mouvements du véhicule.</li>
+  <li><strong>Ne tourner les inserts que s'il y a une intention précise.</strong> L'IA les fabrique très bien à partir du plan large (scènes 1 et 2). Un insert reste utile quand on veut un geste ou un cadrage bien défini.</li>
+  <li><strong>Soigner le son direct.</strong> On garde la prise d'origine : le son du tournage reste dans le film.</li>
+</ol>
+
+<footer>Jeremy Ouisse · décembre 2026</footer>
+
+</main>
+</body>
+</html>
